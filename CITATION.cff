@@ -1,0 +1,56 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Wavelet Coherence Toolkit: wavelet power, cross-wavelet and wavelet coherence analysis with significance testing in Python"
+version: 1.0.0
+date-released: 2026-12-08
+doi: "10.5281/zenodo.24845848"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24845848"
+    description: "Concept DOI: all versions, resolves to the latest"
+  - type: doi
+    value: "10.5281/zenodo.24964847"
+    description: "DOI of version 1.0.0"
+license: MIT
+type: software
+authors:
+  - family-names: Thabet
+    given-names: Amr Ahmed
+    affiliation: Independent Researcher
+repository-code: "https://github.com/amrthabit2000-bot/wavelet-coherence-toolkit"
+keywords:
+  - wavelet analysis
+  - wavelet coherence
+  - cross-wavelet transform
+  - global wavelet spectrum
+  - time series
+  - Python
+references:
+  - type: article
+    authors:
+      - family-names: Torrence
+        given-names: Christopher
+      - family-names: Compo
+        given-names: Gilbert P.
+    title: "A practical guide to wavelet analysis"
+    journal: "Bulletin of the American Meteorological Society"
+    volume: 79
+    start: 61
+    end: 78
+    year: 1998
+    doi: "10.1175/1520-0477(1998)079<0061:APGTWA>2.0.CO;2"
+  - type: article
+    authors:
+      - family-names: Grinsted
+        given-names: Aslak
+      - family-names: Moore
+        given-names: John C.
+      - family-names: Jevrejeva
+        given-names: Svetlana
+    title: "Application of the cross wavelet transform and wavelet coherence to geophysical time series"
+    journal: "Nonlinear Processes in Geophysics"
+    volume: 11
+    start: 561
+    end: 566
+    year: 2004
+    doi: "10.5194/npg-11-561-2004"

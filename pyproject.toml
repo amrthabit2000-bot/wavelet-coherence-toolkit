@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wavelet-coherence"
+version = "1.0.0"
+description = "Wavelet power spectrum, global wavelet spectrum, cross-wavelet transform and wavelet coherence for time series"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md"]
+authors = [{name = "Amr Ahmed Thabet"}]
+requires-python = ">=3.10"
+keywords = ["wavelet", "wavelet coherence", "cross-wavelet", "time series"]
+dependencies = ["numpy>=1.23", "scipy>=1.9", "pandas>=1.5", "matplotlib>=3.6",
+                "openpyxl>=3.1.5", "python-docx>=0.8.11", "xlrd>=2.0.2"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+wavelet-gui = "wavelet_coherence.gui:main"
+
+[project.urls]
+Repository = "https://github.com/amrthabit2000-bot/wavelet-coherence-toolkit"
+
+[tool.setuptools]
+packages = ["wavelet_coherence"]

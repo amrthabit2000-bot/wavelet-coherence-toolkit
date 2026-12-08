@@ -1,0 +1,7 @@
+numpy>=1.23
+scipy>=1.9
+pandas>=1.5
+matplotlib>=3.6
+openpyxl>=3.1.5
+python-docx>=0.8.11
+xlrd>=2.0.2

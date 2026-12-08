@@ -1,0 +1,38 @@
+{
+  "title": "Wavelet Coherence Toolkit: wavelet power, cross-wavelet and wavelet coherence analysis with significance testing in Python",
+  "upload_type": "software",
+  "description": "<p>A Python package for the continuous wavelet transform, the global wavelet spectrum, the cross-wavelet transform and wavelet coherence of evenly sampled time series. It ports the methods of Torrence and Compo (1998) and Grinsted et al. (2004) and adds a Monte Carlo significance test and a family-wise test for the global wavelet spectrum, one rule for picking spectral peaks, phase statistics restricted to significant regions outside the cone of influence, a report of missing values, CSV/JSON and Word tables, figures, and a desktop window. Known-answer tests and an example with monthly toward and away means of the aa index, 1868-2026, are included. The example data (examples/data) are distributed under CC BY-NC 4.0; the code is MIT.</p>",
+  "creators": [
+    {
+      "name": "Thabet, Amr Ahmed",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "license": "mit",
+  "access_right": "open",
+  "keywords": [
+    "wavelet analysis",
+    "wavelet coherence",
+    "cross-wavelet transform",
+    "global wavelet spectrum",
+    "time series",
+    "Python"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1175/1520-0477(1998)079<0061:APGTWA>2.0.CO;2",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5194/npg-11-561-2004",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/grinsted/wavelet-coherence",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    }
+  ]
+}
